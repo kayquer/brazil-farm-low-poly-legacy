@@ -1,12 +1,12 @@
-# Scitizia: agro 64 bits — 34 modelos low poly do campo brasileiro em glTF/GLB (CC0)
+# Scitizia: agro 64 bits — 46 modelos low poly do campo brasileiro em glTF/GLB (CC0)
 
-🇬🇧 [English](README.md) · 🇧🇷 Português · 🇪🇸 [Español](README.es.md)
+🇧🇷 Português · **🇬🇧 [Read in English](README.md)**
 
-![Capa: usina de cana, treminhão, colhedoras, trator, pulverizador, pivô central, avião agrícola e drone low poly sobre a grama](docs/capa-agro-64.jpg)
+![Capa: usina de cana, treminhão, colhedoras, roda d'água, fardos de feno, trator, pulverizador, pivô central, avião agrícola e drone low poly sobre a grama](docs/capa-agro-64.jpg)
 
-![Mosaico com os 34 modelos do pacote](docs/todos.jpg)
+![Mosaico com os 46 modelos do pacote](docs/todos.jpg)
 
-**Scitizia: agro 64 bits** é um pacote gratuito de 34 modelos low poly do agro brasileiro, com o visual retrô dos consoles de 64 bits: a usina de cana, o treminhão canavieiro, a colhedora de cana e o transbordo, a colhedora de grãos, a carreta graneleira, o trator com plantadeira, o pulverizador autopropelido, o avião agrícola, o drone de pulverização e o pivô central, além de armazém, secador, silo-bolsa, trem graneleiro, curral, caminhão boiadeiro, terreiro e tulha de café, viveiro de mudas e a beira de estrada rural (venda, capela, escola e borracharia). São os mesmos modelos das lavouras e estradas do jogo de rali **Kaltror Rally**, montados pelo próprio código do jogo. Nomes genéricos, sem marca de fabricante; placas em branco.
+**Scitizia: agro 64 bits** é um pacote gratuito de 46 modelos low poly do agro brasileiro, com o visual retrô dos consoles de 64 bits: a usina de cana, o treminhão canavieiro, a colhedora de cana e o transbordo, a colhedora de grãos, a carreta graneleira, o trator com plantadeira, o pulverizador autopropelido, o avião agrícola, o drone de pulverização e o pivô central, além de armazém, secador, silo-bolsa, trem graneleiro, curral, balança de gado, silo trincheira, fardos de feno, caminhão boiadeiro, o sítio (galinheiro, chiqueiro, monjolo, roda d'água, casa de farinha e carro de boi), terreiro e tulha de café, viveiro de mudas, estufa, grade aradora, enfardadeira e a beira de estrada rural (venda, capela, escola e borracharia). São os mesmos modelos das lavouras e estradas do jogo de rali **Kaltror Rally**, montados pelo próprio código do jogo. Nomes genéricos, sem marca de fabricante; placas em branco.
 
 ⬇️ **[Baixe o zip na página do pacote](https://kkyqr.itch.io/scitizia-agro-64)** (grátis, doação opcional)
 
@@ -14,7 +14,7 @@
 
 | | |
 |---|---|
-| Modelos | 34: cana (4) · grãos (7) · pecuária (5) · café (4) · mudas (2) · máquinas (5) · aéreo (2) · beira de estrada rural (5) |
+| Modelos | 46: cana (4) · grãos (7) · pecuária (8) · sítio (6) · café (4) · mudas (3) · máquinas (7) · aéreo (2) · beira de estrada rural (5) |
 | Formato | glTF 2.0 binário (`.glb`), um modelo por arquivo, texturas embutidas (também soltas em `texturas/`) |
 | Triângulos | 104 a 8.364 por modelo |
 | Tamanho | 17,7 a 1.093,8 KB por arquivo |
@@ -38,7 +38,7 @@
 |---|---|---|---|---|---|
 | <img src="previas/usina_de_cana.png" width="120" alt="Usina de cana"> | **Usina de cana**<br>[`usina_de_cana.glb`](modelos/usina_de_cana.glb) | Usina de açúcar e etanol: moenda em galpão comprido, caldeira com duas chaminés de tijolo, destilaria com tanques e colunas, pilha de bagaço com a esteira e um reboque de cana na mesa alimentadora | 5.428 | 59,1 × 44,6 × 38,1 m | 717,7 KB |
 | <img src="previas/caminhao_canavieiro.png" width="120" alt="Caminhão canavieiro (treminhão)"> | **Caminhão canavieiro (treminhão)**<br>[`caminhao_canavieiro.glb`](modelos/caminhao_canavieiro.glb) | Cavalo mecânico com dois reboques de gaiola carregados de cana picada, montado inteiro (26 m) | 8.364 | 3,0 × 4,1 × 25,9 m | 1.093,8 KB |
-| <img src="previas/colhedora_de_cana.png" width="120" alt="Colhedora de cana"> | **Colhedora de cana**<br>[`colhedora_de_cana.glb`](modelos/colhedora_de_cana.glb) | Colhedora de esteiras com divisores de linha em espiral, cortador de pontas, cabine na frente, extrator de palha e o elevador de descarga para o lado direito | 1.046 | 4,8 × 5,5 × 11,0 m | 144,6 KB |
+| <img src="previas/colhedora_de_cana.png" width="120" alt="Colhedora de cana"> | **Colhedora de cana**<br>[`colhedora_de_cana.glb`](modelos/colhedora_de_cana.glb) | Colhedora de esteiras com divisores de linha em espiral, cortador de pontas, cabine na frente, extrator de palha e o elevador de descarga para o lado direito | 1.046 | 4,8 × 5,5 × 11,0 m | 144,5 KB |
 | <img src="previas/transbordo_de_cana.png" width="120" alt="Transbordo de cana"> | **Transbordo de cana**<br>[`transbordo_de_cana.glb`](modelos/transbordo_de_cana.glb) | Trator puxando o carrinho alto de caçamba basculante cheio de cana, que acompanha a colhedora | 3.046 | 3,2 × 3,4 × 9,9 m | 408,2 KB |
 
 ## Grãos
@@ -53,7 +53,7 @@
 | <img src="previas/armazem_graneleiro.png" width="120" alt="Armazém graneleiro"> | **Armazém graneleiro**<br>[`armazem_graneleiro.glb`](modelos/armazem_graneleiro.glb) | Armazém de chapa galvanizada de 20 × 12 m com telhado de duas águas, portões de correr, ventiladores no alto, moega coberta na frente e a correia subindo pelo lado | 1.792 | 21,4 × 12,0 × 14,9 m | 242,0 KB |
 | <img src="previas/secador_de_graos.png" width="120" alt="Secador de grãos"> | **Secador de grãos**<br>[`secador_de_graos.glb`](modelos/secador_de_graos.glb) | Coluna do secador com faixas e coifa, elevador de canecas com as bicas, silo-pulmão ao lado e a fornalha de lenha com a chaminé | 740 | 10,5 × 18,4 × 6,7 m | 106,7 KB |
 | <img src="previas/silo_bolsa.png" width="120" alt="Silo-bolsa"> | **Silo-bolsa**<br>[`silo_bolsa.glb`](modelos/silo_bolsa.glb) | Bolsa de plástico branco comprida, deitada no chão, com as marcas da dobra e a terra encostada | 780 | 26,3 × 2,7 × 3,0 m | 105,4 KB |
-| <img src="previas/trem_graneleiro.png" width="120" alt="Trem graneleiro"> | **Trem graneleiro**<br>[`trem_graneleiro.glb`](modelos/trem_graneleiro.glb) | Locomotiva diesel de capô comprido e três vagões hopper com a carga de grão, sobre bitola de 1,6 m (58 m) | 1.852 | 3,1 × 4,5 × 59,3 m | 247,3 KB |
+| <img src="previas/trem_graneleiro.png" width="120" alt="Trem graneleiro"> | **Trem graneleiro**<br>[`trem_graneleiro.glb`](modelos/trem_graneleiro.glb) | Locomotiva diesel de capô comprido e três vagões hopper com a carga de grão, sobre bitola de 1,6 m (59 m) | 1.852 | 3,1 × 4,5 × 59,3 m | 247,3 KB |
 
 ## Pecuária
 
@@ -65,7 +65,23 @@
 | <img src="previas/caminhao_boiadeiro.png" width="120" alt="Caminhão boiadeiro"> | **Caminhão boiadeiro**<br>[`caminhao_boiadeiro.glb`](modelos/caminhao_boiadeiro.glb) | Caminhão de carroceria de grades de tábuas com as portas de trás | 4.056 | 3,0 × 4,1 × 13,8 m | 537,8 KB |
 | <img src="previas/cocho_de_sal.png" width="120" alt="Cocho de sal"> | **Cocho de sal**<br>[`cocho_de_sal.glb`](modelos/cocho_de_sal.glb) | Cocho de madeira coberto para o sal do gado | 116 | 3,4 × 2,0 × 1,6 m | 21,0 KB |
 | <img src="previas/porteira_de_fazenda.png" width="120" alt="Porteira de fazenda"> | **Porteira de fazenda**<br>[`porteira_de_fazenda.glb`](modelos/porteira_de_fazenda.glb) | Porteira de cinco tábuas com o Z, aberta para fora, mourões e o começo das cercas de arame | 236 | 5,6 × 2,2 × 4,1 m | 34,8 KB |
+| <img src="previas/balanca_de_gado.png" width="120" alt="Balança de gado"> | **Balança de gado**<br>[`balanca_de_gado.glb`](modelos/balanca_de_gado.glb) | Gaiola de tubos sobre a plataforma, porteiras de guilhotina nas duas pontas, cobertura de chapa, casinha do balanceiro com o mostrador e o começo dos corredores | 1.132 | 5,2 × 3,8 × 8,6 m | 156,4 KB |
+| <img src="previas/silo_trincheira.png" width="120" alt="Silo trincheira"> | **Silo trincheira**<br>[`silo_trincheira.glb`](modelos/silo_trincheira.glb) | Paredes de concreto inclinadas com contrafortes, a silagem coberta de lona branca com pneus velhos por cima e a frente cortada | 1.856 | 8,6 × 3,1 × 19,0 m | 245,9 KB |
+| <img src="previas/fardos_de_feno.png" width="120" alt="Fardos de feno"> | **Fardos de feno**<br>[`fardos_de_feno.glb`](modelos/fardos_de_feno.glb) | Pirâmide de rolos de feno, fardinhos quadrados empilhados com os barbantes e dois rolos de silagem embrulhados | 3.312 | 8,0 × 4,1 × 4,5 m | 439,4 KB |
 | <img src="previas/mata_burro.png" width="120" alt="Mata-burro"> | **Mata-burro**<br>[`mata_burro.glb`](modelos/mata_burro.glb) | Fosso com trilhos atravessados, vigas de concreto e as alas brancas | 420 | 5,4 × 1,5 × 3,0 m | 57,7 KB |
+
+## Sítio
+
+![Sítio](docs/sitio.jpg)
+
+| Prévia | Modelo | Descrição | Triângulos | Tamanho (L × A × P) | Arquivo |
+|---|---|---|---|---|---|
+| <img src="previas/galinheiro.png" width="120" alt="Galinheiro"> | **Galinheiro**<br>[`galinheiro.glb`](modelos/galinheiro.glb) | Galinheiro de tábuas sobre pés, telhado de uma água, rampa de ripas, ninhos do lado, cercado de tela com o portãozinho, comedouro, bebedouro e sete galinhas | 1.650 | 4,0 × 3,0 × 7,1 m | 220,8 KB |
+| <img src="previas/chiqueiro.png" width="120" alt="Chiqueiro"> | **Chiqueiro**<br>[`chiqueiro.glb`](modelos/chiqueiro.glb) | Três baias de muretas rebocadas, telhado de uma água no fundo, cochos de cimento, portinholas de tábuas e os porcos, com uma porca e três leitões | 3.174 | 8,9 × 2,6 × 5,7 m | 420,8 KB |
+| <img src="previas/monjolo.png" width="120" alt="Monjolo"> | **Monjolo**<br>[`monjolo.glb`](modelos/monjolo.glb) | Haste comprida no eixo entre dois esteios, o cocho que enche com a água da bica, a mão de pilão no pilão e o ranchinho de palha | 480 | 2,5 × 3,5 × 10,2 m | 73,7 KB |
+| <img src="previas/roda_dagua.png" width="120" alt="Roda d'água"> | **Roda d'água**<br>[`roda_dagua.glb`](modelos/roda_dagua.glb) | Roda de madeira de 5,6 m com as caçambas, a bica por cima em cavaletes, o canal de pedra e a casinha do moinho de fubá | 1.662 | 6,1 × 6,5 × 11,0 m | 226,8 KB |
+| <img src="previas/casa_de_farinha.png" width="120" alt="Casa de farinha"> | **Casa de farinha**<br>[`casa_de_farinha.glb`](modelos/casa_de_farinha.glb) | Barracão aberto de palha com o forno de tijolo e o tacho, roda de ralar com o caititu, prensa de fuso, mandioca amontoada e sacos de farinha | 1.496 | 9,6 × 4,6 × 10,0 m | 210,1 KB |
+| <img src="previas/carro_de_boi.png" width="120" alt="Carro de boi"> | **Carro de boi**<br>[`carro_de_boi.glb`](modelos/carro_de_boi.glb) | Rodas maciças com as cambotas, mesa de tábuas com os fueiros, carga de lenha, cabeçalho apoiado na forquilha e a canga deitada na ponta | 996 | 2,0 × 1,9 × 7,2 m | 134,8 KB |
 
 ## Café
 
@@ -85,6 +101,7 @@
 | Prévia | Modelo | Descrição | Triângulos | Tamanho (L × A × P) | Arquivo |
 |---|---|---|---|---|---|
 | <img src="previas/viveiro_de_mudas.png" width="120" alt="Viveiro de mudas"> | **Viveiro de mudas**<br>[`viveiro_de_mudas.glb`](modelos/viveiro_de_mudas.glb) | Viveiro de sombrite com estrutura de madeira, canteiros suspensos de tubetes com mudas e caixa d'água de fibra na torre | 3.428 | 22,5 × 5,5 × 9,9 m | 449,6 KB |
+| <img src="previas/estufa_agricola.png" width="120" alt="Estufa agrícola"> | **Estufa agrícola**<br>[`estufa_agricola.glb`](modelos/estufa_agricola.glb) | Estufa em arco de 8 × 18 m: tubos galvanizados, filme plástico no teto e nas pontas, cortinas laterais enroladas e três canteiros de hortaliças | 3.548 | 8,3 × 4,4 × 18,1 m | 464,2 KB |
 | <img src="previas/talhao_de_mudas.png" width="120" alt="Talhão de mudas"> | **Talhão de mudas**<br>[`talhao_de_mudas.glb`](modelos/talhao_de_mudas.glb) | Solo preparado com as linhas de mudas de eucalipto recém-plantadas em nível | 880 | 24,0 × 1,1 × 18,0 m | 118,4 KB |
 
 ## Máquinas
@@ -94,7 +111,9 @@
 | Prévia | Modelo | Descrição | Triângulos | Tamanho (L × A × P) | Arquivo |
 |---|---|---|---|---|---|
 | <img src="previas/trator_com_plantadeira.png" width="120" alt="Trator com plantadeira"> | **Trator com plantadeira**<br>[`trator_com_plantadeira.glb`](modelos/trator_com_plantadeira.glb) | Trator de rodas puxando a plantadeira dobrada para o transporte (3,4 m) | 2.994 | 3,4 × 2,9 × 8,7 m | 398,1 KB |
-| <img src="previas/trator_com_plantadeira_aberta.png" width="120" alt="Trator com plantadeira aberta"> | **Trator com plantadeira aberta**<br>[`trator_com_plantadeira_aberta.glb`](modelos/trator_com_plantadeira_aberta.glb) | O mesmo trator com a plantadeira aberta para o plantio: 9 linhas em 4,5 m, caixa de adubo e rodas de apoio | 3.730 | 9,0 × 2,9 × 8,7 m | 493,0 KB |
+| <img src="previas/trator_com_plantadeira_aberta.png" width="120" alt="Trator com plantadeira aberta"> | **Trator com plantadeira aberta**<br>[`trator_com_plantadeira_aberta.glb`](modelos/trator_com_plantadeira_aberta.glb) | O mesmo trator com a plantadeira aberta para o plantio: 9 linhas em 9 m, caixa de adubo e rodas de apoio | 3.730 | 9,0 × 2,9 × 8,7 m | 493,0 KB |
+| <img src="previas/trator_com_grade_aradora.png" width="120" alt="Trator com grade aradora"> | **Trator com grade aradora**<br>[`trator_com_grade_aradora.glb`](modelos/trator_com_grade_aradora.glb) | Trator de rodas puxando a grade aradora em V: duas gangas de dez discos cruzadas e as rodas de transporte | 3.332 | 3,8 × 2,9 × 8,5 m | 441,7 KB |
+| <img src="previas/trator_com_enfardadeira.png" width="120" alt="Trator com enfardadeira"> | **Trator com enfardadeira**<br>[`trator_com_enfardadeira.glb`](modelos/trator_com_enfardadeira.glb) | Trator puxando a enfardadeira de rolos (recolhedor na frente, câmara arredondada) e um rolo de feno recém-largado atrás | 2.704 | 2,9 × 2,9 × 10,7 m | 364,2 KB |
 | <img src="previas/pulverizador_autopropelido.png" width="120" alt="Pulverizador autopropelido"> | **Pulverizador autopropelido**<br>[`pulverizador_autopropelido.glb`](modelos/pulverizador_autopropelido.glb) | Pulverizador de rodas altas com cabine na frente, tanque branco e a barra dobrada nos lados | 1.640 | 3,3 × 4,0 × 6,1 m | 220,0 KB |
 | <img src="previas/pulverizador_barra_aberta.png" width="120" alt="Pulverizador com a barra aberta"> | **Pulverizador com a barra aberta**<br>[`pulverizador_barra_aberta.glb`](modelos/pulverizador_barra_aberta.glb) | O mesmo pulverizador com a barra treliçada aberta (30 m) | 1.764 | 30,0 × 4,0 × 6,0 m | 236,0 KB |
 | <img src="previas/pivo_central.png" width="120" alt="Pivô central (um lance)"> | **Pivô central (um lance)**<br>[`pivo_central.glb`](modelos/pivo_central.glb) | Torre central, um lance de 50 m com a treliça e os aspersores pendurados, torre móvel de duas rodas e o balanço de 12 m (o braço corre em +X) | 692 | 63,5 × 4,6 × 4,8 m | 94,0 KB |

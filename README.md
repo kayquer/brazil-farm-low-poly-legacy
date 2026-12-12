@@ -1,12 +1,12 @@
-# Scitizia: 64-bit agro — 34 low poly Brazilian farm models in glTF/GLB (CC0)
+# Scitizia: 64-bit agro — 46 low poly Brazilian farm models in glTF/GLB (CC0)
 
-🇬🇧 English · 🇧🇷 [Português](README.pt-BR.md) · 🇪🇸 [Español](README.es.md)
+🇬🇧 English · **🇧🇷 [Leia em português](README.pt-BR.md)**
 
-![Cover: low poly sugarcane mill, road train, harvesters, tractor, sprayer, center pivot, crop duster plane and drone on grass](docs/capa-agro-64.jpg)
+![Cover: low poly sugarcane mill, road train, harvesters, water wheel, hay bales, tractor, sprayer, center pivot, crop duster plane and drone on grass](docs/capa-agro-64.jpg)
 
-![Mosaic with the 34 models in the pack](docs/todos.jpg)
+![Mosaic with the 46 models in the pack](docs/todos.jpg)
 
-**Scitizia: 64-bit agro** is a free pack of 34 low poly models of Brazilian farming with the retro look of 64-bit consoles: a sugarcane mill, a sugarcane road train, a sugarcane harvester and haul-out wagon, a combine harvester, a grain cart, a tractor with planter, a self-propelled sprayer, a crop duster plane, a spraying drone and a center pivot, plus a grain warehouse, grain dryer, silo bag, grain train, cattle corral, cattle truck, coffee drying yard and storehouse, a seedling nursery and rural roadside buildings (shop, chapel, school and tire repair shop). They are the same models used in the fields and roads of the rally game **Kaltror Rally**, assembled by the game's own code. Generic designs with no manufacturer branding; signs are blank.
+**Scitizia: 64-bit agro** is a free pack of 46 low poly models of Brazilian farming with the retro look of 64-bit consoles: a sugarcane mill, a sugarcane road train, a sugarcane harvester and haul-out wagon, a combine harvester, a grain cart, a tractor with planter, a self-propelled sprayer, a crop duster plane, a spraying drone and a center pivot, plus a grain warehouse, grain dryer, silo bag, grain train, cattle corral, cattle scale, bunker silo, hay bales, cattle truck, a smallholding set (chicken coop, pigsty, monjolo water-powered pounder, water wheel, cassava flour house and ox cart), coffee drying yard and storehouse, a seedling nursery, a greenhouse, a disc harrow, a round baler and rural roadside buildings (shop, chapel, school and tire repair shop). They are the same models used in the fields and roads of the rally game **Kaltror Rally**, assembled by the game's own code. Generic designs with no manufacturer branding; signs are blank.
 
 ⬇️ **[Download the zip from the pack page](https://kkyqr.itch.io/scitizia-agro-64)** (free, optional donation)
 
@@ -14,7 +14,7 @@
 
 | | |
 |---|---|
-| Models | 34: sugarcane (4) · grain (7) · cattle (5) · coffee (4) · seedlings (2) · machines (5) · aerial (2) · rural roadside (5) |
+| Models | 46: sugarcane (4) · grain (7) · cattle (8) · smallholding (6) · coffee (4) · seedlings (3) · machines (7) · aerial (2) · rural roadside (5) |
 | Format | binary glTF 2.0 (`.glb`), one model per file, textures embedded (also as PNG in `texturas/`) |
 | Triangles | 104 to 8,364 per model |
 | File size | 17.7 to 1,093.8 KB |
@@ -38,7 +38,7 @@
 |---|---|---|---|---|---|
 | <img src="previas/usina_de_cana.png" width="120" alt="Sugarcane mill"> | **Sugarcane mill**<br>[`usina_de_cana.glb`](modelos/usina_de_cana.glb) | Sugar and ethanol mill: long crushing hall, boiler house with two brick chimneys, distillery tanks and columns, bagasse pile with its conveyor and a cane trailer at the feed table | 5,428 | 59.1 × 44.6 × 38.1 m | 717.7 KB |
 | <img src="previas/caminhao_canavieiro.png" width="120" alt="Sugarcane road train"> | **Sugarcane road train**<br>[`caminhao_canavieiro.glb`](modelos/caminhao_canavieiro.glb) | Truck tractor with two cage trailers loaded with chopped cane, assembled as one model (26 m) | 8,364 | 3.0 × 4.1 × 25.9 m | 1,093.8 KB |
-| <img src="previas/colhedora_de_cana.png" width="120" alt="Sugarcane harvester"> | **Sugarcane harvester**<br>[`colhedora_de_cana.glb`](modelos/colhedora_de_cana.glb) | Tracked harvester with spiral crop dividers, topper, cab at the front, trash extractor and the unloading elevator to the right | 1,046 | 4.8 × 5.5 × 11.0 m | 144.6 KB |
+| <img src="previas/colhedora_de_cana.png" width="120" alt="Sugarcane harvester"> | **Sugarcane harvester**<br>[`colhedora_de_cana.glb`](modelos/colhedora_de_cana.glb) | Tracked harvester with spiral crop dividers, topper, cab at the front, trash extractor and the unloading elevator to the right | 1,046 | 4.8 × 5.5 × 11.0 m | 144.5 KB |
 | <img src="previas/transbordo_de_cana.png" width="120" alt="Cane haul-out wagon"> | **Cane haul-out wagon**<br>[`transbordo_de_cana.glb`](modelos/transbordo_de_cana.glb) | Tractor pulling the tall tipping wagon full of cane that runs beside the harvester | 3,046 | 3.2 × 3.4 × 9.9 m | 408.2 KB |
 
 ## Grain
@@ -65,7 +65,23 @@
 | <img src="previas/caminhao_boiadeiro.png" width="120" alt="Cattle truck"> | **Cattle truck**<br>[`caminhao_boiadeiro.glb`](modelos/caminhao_boiadeiro.glb) | Truck with a slatted board body and rear doors | 4,056 | 3.0 × 4.1 × 13.8 m | 537.8 KB |
 | <img src="previas/cocho_de_sal.png" width="120" alt="Salt trough"> | **Salt trough**<br>[`cocho_de_sal.glb`](modelos/cocho_de_sal.glb) | Covered wooden trough for cattle salt | 116 | 3.4 × 2.0 × 1.6 m | 21.0 KB |
 | <img src="previas/porteira_de_fazenda.png" width="120" alt="Farm gate"> | **Farm gate**<br>[`porteira_de_fazenda.glb`](modelos/porteira_de_fazenda.glb) | Five-board gate with the Z brace, swung open, posts and the start of the wire fences | 236 | 5.6 × 2.2 × 4.1 m | 34.8 KB |
+| <img src="previas/balanca_de_gado.png" width="120" alt="Cattle scale"> | **Cattle scale**<br>[`balanca_de_gado.glb`](modelos/balanca_de_gado.glb) | Tube cage on a weighing platform, guillotine gates at both ends, sheet roof, the scale keeper's booth with a blank dial and the start of the alleys | 1,132 | 5.2 × 3.8 × 8.6 m | 156.4 KB |
+| <img src="previas/silo_trincheira.png" width="120" alt="Bunker silo"> | **Bunker silo**<br>[`silo_trincheira.glb`](modelos/silo_trincheira.glb) | Sloped concrete walls with buttresses, silage covered with a tarp held down by old tires, open front showing the cut face | 1,856 | 8.6 × 3.1 × 19.0 m | 245.9 KB |
+| <img src="previas/fardos_de_feno.png" width="120" alt="Hay bales"> | **Hay bales**<br>[`fardos_de_feno.glb`](modelos/fardos_de_feno.glb) | Pyramid of round hay bales, a stack of small square bales with their twine and two wrapped silage bales | 3,312 | 8.0 × 4.1 × 4.5 m | 439.4 KB |
 | <img src="previas/mata_burro.png" width="120" alt="Cattle grid"> | **Cattle grid**<br>[`mata_burro.glb`](modelos/mata_burro.glb) | Pit with rails laid across, concrete beams and white wing posts | 420 | 5.4 × 1.5 × 3.0 m | 57.7 KB |
+
+## Smallholding
+
+![Smallholding](docs/sitio.jpg)
+
+| Preview | Model | Description | Triangles | Size (W × H × D) | File |
+|---|---|---|---|---|---|
+| <img src="previas/galinheiro.png" width="120" alt="Chicken coop"> | **Chicken coop**<br>[`galinheiro.glb`](modelos/galinheiro.glb) | Board coop on legs with a lean-to roof, slatted ramp, nest boxes on the side, wire-mesh run with a small gate, feeder, waterer and seven chickens | 1,650 | 4.0 × 3.0 × 7.1 m | 220.8 KB |
+| <img src="previas/chiqueiro.png" width="120" alt="Pigsty"> | **Pigsty**<br>[`chiqueiro.glb`](modelos/chiqueiro.glb) | Three pens with plastered low walls, lean-to roof over the back, concrete troughs, board gates and the pigs, including a sow with three piglets | 3,174 | 8.9 × 2.6 × 5.7 m | 420.8 KB |
+| <img src="previas/monjolo.png" width="120" alt="Monjolo (water-powered pounder)"> | **Monjolo (water-powered pounder)**<br>[`monjolo.glb`](modelos/monjolo.glb) | Long beam pivoting between two posts, the trough at the back that fills from the water chute, the pestle in the mortar and a small thatched shelter | 480 | 2.5 × 3.5 × 10.2 m | 73.7 KB |
+| <img src="previas/roda_dagua.png" width="120" alt="Water wheel"> | **Water wheel**<br>[`roda_dagua.glb`](modelos/roda_dagua.glb) | 5.6 m wooden overshot wheel with buckets, the elevated chute on trestles, a stone channel and the small cornmeal mill house | 1,662 | 6.1 × 6.5 × 11.0 m | 226.8 KB |
+| <img src="previas/casa_de_farinha.png" width="120" alt="Cassava flour house"> | **Cassava flour house**<br>[`casa_de_farinha.glb`](modelos/casa_de_farinha.glb) | Open thatched shed with a brick oven and wide roasting pan, grating wheel with the grater, screw press, piled cassava roots and flour sacks | 1,496 | 9.6 × 4.6 × 10.0 m | 210.1 KB |
+| <img src="previas/carro_de_boi.png" width="120" alt="Ox cart"> | **Ox cart**<br>[`carro_de_boi.glb`](modelos/carro_de_boi.glb) | Solid wooden wheels with crescent cutouts, board deck with side stakes, a load of firewood, the pole resting on a forked stick and the yoke at its tip | 996 | 2.0 × 1.9 × 7.2 m | 134.8 KB |
 
 ## Coffee
 
@@ -85,6 +101,7 @@
 | Preview | Model | Description | Triangles | Size (W × H × D) | File |
 |---|---|---|---|---|---|
 | <img src="previas/viveiro_de_mudas.png" width="120" alt="Seedling nursery"> | **Seedling nursery**<br>[`viveiro_de_mudas.glb`](modelos/viveiro_de_mudas.glb) | Shade-cloth nursery on a wooden frame, raised beds of seedling tubes and a fiberglass water tank on a tower | 3,428 | 22.5 × 5.5 × 9.9 m | 449.6 KB |
+| <img src="previas/estufa_agricola.png" width="120" alt="Greenhouse"> | **Greenhouse**<br>[`estufa_agricola.glb`](modelos/estufa_agricola.glb) | 8 × 18 m arched greenhouse: galvanized tubes, plastic film on the roof and ends, rolled-up side curtains and three vegetable beds inside | 3,548 | 8.3 × 4.4 × 18.1 m | 464.2 KB |
 | <img src="previas/talhao_de_mudas.png" width="120" alt="Seedling plot"> | **Seedling plot**<br>[`talhao_de_mudas.glb`](modelos/talhao_de_mudas.glb) | Prepared soil with rows of freshly planted eucalyptus seedlings on the contour | 880 | 24.0 × 1.1 × 18.0 m | 118.4 KB |
 
 ## Machines
@@ -94,7 +111,9 @@
 | Preview | Model | Description | Triangles | Size (W × H × D) | File |
 |---|---|---|---|---|---|
 | <img src="previas/trator_com_plantadeira.png" width="120" alt="Tractor with planter"> | **Tractor with planter**<br>[`trator_com_plantadeira.glb`](modelos/trator_com_plantadeira.glb) | Wheeled tractor pulling the planter folded for transport (3.4 m) | 2,994 | 3.4 × 2.9 × 8.7 m | 398.1 KB |
-| <img src="previas/trator_com_plantadeira_aberta.png" width="120" alt="Tractor with open planter"> | **Tractor with open planter**<br>[`trator_com_plantadeira_aberta.glb`](modelos/trator_com_plantadeira_aberta.glb) | The same tractor with the planter unfolded: 9 rows over 4.5 m, fertilizer hopper and gauge wheels | 3,730 | 9.0 × 2.9 × 8.7 m | 493.0 KB |
+| <img src="previas/trator_com_plantadeira_aberta.png" width="120" alt="Tractor with open planter"> | **Tractor with open planter**<br>[`trator_com_plantadeira_aberta.glb`](modelos/trator_com_plantadeira_aberta.glb) | The same tractor with the planter unfolded: 9 rows over 9 m, fertilizer hopper and gauge wheels | 3,730 | 9.0 × 2.9 × 8.7 m | 493.0 KB |
+| <img src="previas/trator_com_grade_aradora.png" width="120" alt="Tractor with disc harrow"> | **Tractor with disc harrow**<br>[`trator_com_grade_aradora.glb`](modelos/trator_com_grade_aradora.glb) | Wheeled tractor pulling an offset disc harrow: V frame, two crossed gangs of ten discs and transport wheels | 3,332 | 3.8 × 2.9 × 8.5 m | 441.7 KB |
+| <img src="previas/trator_com_enfardadeira.png" width="120" alt="Tractor with round baler"> | **Tractor with round baler**<br>[`trator_com_enfardadeira.glb`](modelos/trator_com_enfardadeira.glb) | Tractor pulling a round baler (pickup at the front, rounded chamber) with a freshly dropped hay bale behind | 2,704 | 2.9 × 2.9 × 10.7 m | 364.2 KB |
 | <img src="previas/pulverizador_autopropelido.png" width="120" alt="Self-propelled sprayer"> | **Self-propelled sprayer**<br>[`pulverizador_autopropelido.glb`](modelos/pulverizador_autopropelido.glb) | High-clearance sprayer with the cab at the front, white tank and the boom folded along the sides | 1,640 | 3.3 × 4.0 × 6.1 m | 220.0 KB |
 | <img src="previas/pulverizador_barra_aberta.png" width="120" alt="Sprayer with open boom"> | **Sprayer with open boom**<br>[`pulverizador_barra_aberta.glb`](modelos/pulverizador_barra_aberta.glb) | The same sprayer with the truss boom open (30 m) | 1,764 | 30.0 × 4.0 × 6.0 m | 236.0 KB |
 | <img src="previas/pivo_central.png" width="120" alt="Center pivot (one span)"> | **Center pivot (one span)**<br>[`pivo_central.glb`](modelos/pivo_central.glb) | Pivot point tower, a 50 m span with truss and hanging sprinklers, a two-wheel drive tower and the 12 m overhang (the arm runs along +X) | 692 | 63.5 × 4.6 × 4.8 m | 94.0 KB |

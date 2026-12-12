@@ -105,7 +105,7 @@
    "el": 0.3,
    "arq": "colhedora_de_cana",
    "triangulos": 1046,
-   "kb": 144.6,
+   "kb": 144.5,
    "materiaisExportados": 3,
    "caixa": [
     4.76,
@@ -430,7 +430,7 @@
    "id": "trem_graneleiro",
    "nome": "Trem graneleiro",
    "secao": "Grãos",
-   "descricao": "Locomotiva diesel de capô comprido e três vagões hopper com a carga de grão, sobre bitola de 1,6 m (58 m)",
+   "descricao": "Locomotiva diesel de capô comprido e três vagões hopper com a carga de grão, sobre bitola de 1,6 m (59 m)",
    "el": 0.3,
    "arq": "trem_graneleiro",
    "triangulos": 1852,
@@ -618,6 +618,115 @@
    "malhas": 2
   },
   {
+   "id": "balanca_de_gado",
+   "nome": "Balança de gado",
+   "secao": "Pecuária",
+   "descricao": "Gaiola de tubos sobre a plataforma, porteiras de guilhotina nas duas pontas, cobertura de chapa, casinha do balanceiro com o mostrador e o começo dos corredores",
+   "el": 0.4,
+   "arq": "balanca_de_gado",
+   "triangulos": 1132,
+   "kb": 156.4,
+   "materiaisExportados": 4,
+   "caixa": [
+    5.227,
+    3.814,
+    8.58
+   ],
+   "base": 0,
+   "materiais": [
+    "liso",
+    "xadrez",
+    "metal",
+    "chapa",
+    "madeira"
+   ],
+   "texturas": [
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ]
+   ],
+   "malhas": 5
+  },
+  {
+   "id": "silo_trincheira",
+   "nome": "Silo trincheira",
+   "secao": "Pecuária",
+   "descricao": "Paredes de concreto inclinadas com contrafortes, a silagem coberta de lona branca com pneus velhos por cima e a frente cortada",
+   "el": 0.45,
+   "arq": "silo_trincheira",
+   "triangulos": 1856,
+   "kb": 245.9,
+   "materiaisExportados": 2,
+   "caixa": [
+    8.6,
+    3.05,
+    19
+   ],
+   "base": 0,
+   "materiais": [
+    "liso",
+    "lona",
+    "pneu"
+   ],
+   "texturas": [
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ]
+   ],
+   "malhas": 3
+  },
+  {
+   "id": "fardos_de_feno",
+   "nome": "Fardos de feno",
+   "secao": "Pecuária",
+   "descricao": "Pirâmide de rolos de feno, fardinhos quadrados empilhados com os barbantes e dois rolos de silagem embrulhados",
+   "el": 0.35,
+   "arq": "fardos_de_feno",
+   "triangulos": 3312,
+   "kb": 439.4,
+   "materiaisExportados": 2,
+   "caixa": [
+    7.97,
+    4.138,
+    4.54
+   ],
+   "base": -0.005,
+   "materiais": [
+    "liso",
+    "lona",
+    "palha"
+   ],
+   "texturas": [
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ]
+   ],
+   "malhas": 3
+  },
+  {
    "id": "mata_burro",
    "nome": "Mata-burro",
    "secao": "Pecuária",
@@ -644,6 +753,239 @@
     ]
    ],
    "malhas": 2
+  },
+  {
+   "id": "galinheiro",
+   "nome": "Galinheiro",
+   "secao": "Sítio",
+   "descricao": "Galinheiro de tábuas sobre pés, telhado de uma água, rampa de ripas, ninhos do lado, cercado de tela com o portãozinho, comedouro, bebedouro e sete galinhas",
+   "el": 0.4,
+   "arq": "galinheiro",
+   "triangulos": 1650,
+   "kb": 220.8,
+   "materiaisExportados": 3,
+   "caixa": [
+    4.03,
+    2.973,
+    7.149
+   ],
+   "base": -0.017,
+   "materiais": [
+    "liso",
+    "madeira",
+    "chapa",
+    "metal"
+   ],
+   "texturas": [
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ]
+   ],
+   "malhas": 4
+  },
+  {
+   "id": "chiqueiro",
+   "nome": "Chiqueiro",
+   "secao": "Sítio",
+   "descricao": "Três baias de muretas rebocadas, telhado de uma água no fundo, cochos de cimento, portinholas de tábuas e os porcos, com uma porca e três leitões",
+   "el": 0.45,
+   "arq": "chiqueiro",
+   "triangulos": 3174,
+   "kb": 420.8,
+   "materiaisExportados": 4,
+   "caixa": [
+    8.9,
+    2.583,
+    5.737
+   ],
+   "base": 0,
+   "materiais": [
+    "liso",
+    "lona",
+    "madeira",
+    "chapa",
+    "metal"
+   ],
+   "texturas": [
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ]
+   ],
+   "malhas": 5
+  },
+  {
+   "id": "monjolo",
+   "nome": "Monjolo",
+   "secao": "Sítio",
+   "descricao": "Haste comprida no eixo entre dois esteios, o cocho que enche com a água da bica, a mão de pilão no pilão e o ranchinho de palha",
+   "el": 0.3,
+   "arq": "monjolo",
+   "triangulos": 480,
+   "kb": 73.7,
+   "materiaisExportados": 2,
+   "caixa": [
+    2.522,
+    3.508,
+    10.17
+   ],
+   "base": 0,
+   "materiais": [
+    "liso",
+    "madeira",
+    "palha"
+   ],
+   "texturas": [
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ]
+   ],
+   "malhas": 3
+  },
+  {
+   "id": "roda_dagua",
+   "nome": "Roda d'água",
+   "secao": "Sítio",
+   "descricao": "Roda de madeira de 5,6 m com as caçambas, a bica por cima em cavaletes, o canal de pedra e a casinha do moinho de fubá",
+   "el": 0.3,
+   "arq": "roda_dagua",
+   "triangulos": 1662,
+   "kb": 226.8,
+   "materiaisExportados": 4,
+   "caixa": [
+    6.146,
+    6.505,
+    11
+   ],
+   "base": -0.005,
+   "materiais": [
+    "madeira",
+    "liso",
+    "chapa",
+    "lona",
+    "pedra"
+   ],
+   "texturas": [
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ]
+   ],
+   "malhas": 5
+  },
+  {
+   "id": "casa_de_farinha",
+   "nome": "Casa de farinha",
+   "secao": "Sítio",
+   "descricao": "Barracão aberto de palha com o forno de tijolo e o tacho, roda de ralar com o caititu, prensa de fuso, mandioca amontoada e sacos de farinha",
+   "el": 0.4,
+   "arq": "casa_de_farinha",
+   "triangulos": 1496,
+   "kb": 210.1,
+   "materiaisExportados": 4,
+   "caixa": [
+    9.6,
+    4.621,
+    10
+   ],
+   "base": -0.021,
+   "materiais": [
+    "lona",
+    "liso",
+    "metal",
+    "madeira",
+    "palha"
+   ],
+   "texturas": [
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ]
+   ],
+   "malhas": 5
+  },
+  {
+   "id": "carro_de_boi",
+   "nome": "Carro de boi",
+   "secao": "Sítio",
+   "descricao": "Rodas maciças com as cambotas, mesa de tábuas com os fueiros, carga de lenha, cabeçalho apoiado na forquilha e a canga deitada na ponta",
+   "el": 0.3,
+   "arq": "carro_de_boi",
+   "triangulos": 996,
+   "kb": 134.8,
+   "materiaisExportados": 2,
+   "caixa": [
+    2.02,
+    1.885,
+    7.24
+   ],
+   "base": 0,
+   "materiais": [
+    "madeira",
+    "metal",
+    "liso"
+   ],
+   "texturas": [
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ]
+   ],
+   "malhas": 3
   },
   {
    "id": "terreiro_de_cafe",
@@ -836,6 +1178,39 @@
    "malhas": 3
   },
   {
+   "id": "estufa_agricola",
+   "nome": "Estufa agrícola",
+   "secao": "Mudas",
+   "descricao": "Estufa em arco de 8 × 18 m: tubos galvanizados, filme plástico no teto e nas pontas, cortinas laterais enroladas e três canteiros de hortaliças",
+   "el": 0.4,
+   "arq": "estufa_agricola",
+   "triangulos": 3548,
+   "kb": 464.2,
+   "materiaisExportados": 2,
+   "caixa": [
+    8.34,
+    4.44,
+    18.1
+   ],
+   "base": 0,
+   "materiais": [
+    "metal",
+    "lona",
+    "liso"
+   ],
+   "texturas": [
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ]
+   ],
+   "malhas": 3
+  },
+  {
    "id": "talhao_de_mudas",
    "nome": "Talhão de mudas",
    "secao": "Mudas",
@@ -911,7 +1286,7 @@
    "id": "trator_com_plantadeira_aberta",
    "nome": "Trator com plantadeira aberta",
    "secao": "Máquinas",
-   "descricao": "O mesmo trator com a plantadeira aberta para o plantio: 9 linhas em 4,5 m, caixa de adubo e rodas de apoio",
+   "descricao": "O mesmo trator com a plantadeira aberta para o plantio: 9 linhas em 9 m, caixa de adubo e rodas de apoio",
    "el": 0.35,
    "arq": "trator_com_plantadeira_aberta",
    "triangulos": 3730,
@@ -950,6 +1325,99 @@
     ]
    ],
    "malhas": 6
+  },
+  {
+   "id": "trator_com_grade_aradora",
+   "nome": "Trator com grade aradora",
+   "secao": "Máquinas",
+   "descricao": "Trator de rodas puxando a grade aradora em V: duas gangas de dez discos cruzadas e as rodas de transporte",
+   "el": 0.35,
+   "arq": "trator_com_grade_aradora",
+   "triangulos": 3332,
+   "kb": 441.7,
+   "materiaisExportados": 4,
+   "caixa": [
+    3.76,
+    2.891,
+    8.522
+   ],
+   "base": 0.009,
+   "materiais": [
+    "pneu",
+    "metal",
+    "liso",
+    "xadrez",
+    "vidro",
+    "luz"
+   ],
+   "texturas": [
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ]
+   ],
+   "malhas": 6
+  },
+  {
+   "id": "trator_com_enfardadeira",
+   "nome": "Trator com enfardadeira",
+   "secao": "Máquinas",
+   "descricao": "Trator puxando a enfardadeira de rolos (recolhedor na frente, câmara arredondada) e um rolo de feno recém-largado atrás",
+   "el": 0.3,
+   "arq": "trator_com_enfardadeira",
+   "triangulos": 2704,
+   "kb": 364.2,
+   "materiaisExportados": 5,
+   "caixa": [
+    2.92,
+    2.9,
+    10.65
+   ],
+   "base": 0,
+   "materiais": [
+    "pneu",
+    "metal",
+    "liso",
+    "xadrez",
+    "vidro",
+    "luz",
+    "lona"
+   ],
+   "texturas": [
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ],
+    [
+     64,
+     64
+    ]
+   ],
+   "malhas": 7
   },
   {
    "id": "pulverizador_autopropelido",
@@ -1303,5 +1771,5 @@
   "secador_de_graos"
  ],
  "titulo": "Scitizia: agro 64 bits",
- "subtitulo": "34 modelos low poly: máquinas, usina, armazéns e currais · CC0"
+ "subtitulo": "46 modelos low poly: máquinas, usina, armazéns e currais · CC0"
 }

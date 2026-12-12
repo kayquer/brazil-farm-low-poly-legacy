@@ -4,14 +4,16 @@
 
 **[Descarga gratuita](https://kkyqr.itch.io/scitizia-agro-64)** (donación opcional)
 
-**Brazil Farm Low Poly** (Scitizia: agro 64 bits) es un paquete gratuito de **34 modelos low poly del campo brasileño**, con el aspecto retro de las consolas de 64 bits: caña de azúcar, granos, ganado, café, plantones, maquinaria agrícola, fumigación aérea y el borde de la carretera rural. Son los modelos de los cultivos y caminos del juego de rally Kaltror Rally. Diseños genéricos, sin marcas; los carteles están en blanco.
+**Brazil Farm Low Poly** (Scitizia: agro 64 bits) es un paquete gratuito de **46 modelos low poly del campo brasileño**, con el aspecto retro de las consolas de 64 bits: caña de azúcar, granos, ganado, la vida del sitio rural, café, plantones, maquinaria agrícola, fumigación aérea y el borde de la carretera rural. Son los modelos de los cultivos y caminos del juego de rally Kaltror Rally. Diseños genéricos, sin marcas; los carteles están en blanco.
 
 ## Qué incluye
 
 - **Caña (4):** ingenio azucarero, camión cañero con dos remolques, cosechadora de caña, remolque de transbordo.
 - **Granos (7):** cosechadora (también descargando), tractor con tolva, almacén, secadora, silo bolsa, tren granelero.
-- **Ganado (5)** y **café (4):** corral, camión jaula, comedero de sal, portera, guardaganado; patio de secado, secadora y almacén de café.
-- **Plantones (2)**, **máquinas (5)** y **aéreo (2):** vivero, sembradora, pulverizador autopropulsado, pivote central, avión fumigador y dron de pulverización.
+- **Ganado (8):** corral, camión jaula, comedero de sal, portera, báscula de ganado, silo trinchera, fardos de heno y guardaganado.
+- **Sitio rural (6):** gallinero, chiquero, monjolo (pilón movido por agua), rueda hidráulica con el molino, casa de harina de mandioca y carreta de bueyes.
+- **Café (4):** patio de secado (con y sin café), secadora y almacén de café.
+- **Plantones (3)**, **máquinas (7)** y **aéreo (2):** vivero, invernadero, plantación de plantones, sembradora, rastra de discos, enfardadora de rollos, pulverizador autopropulsado, pivote central, avión fumigador y dron de pulverización.
 - **Borde de carretera rural (5):** tienda de carretera, capilla, escuela rural, gomería y cartel de hacienda.
 
 ## Datos técnicos

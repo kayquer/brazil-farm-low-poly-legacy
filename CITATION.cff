@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "Se usar estes modelos, cite o repositório assim (opcional: os modelos estão em domínio público)."
+title: "Scitizia: agro 64 bits - 46 modelos low poly do campo brasileiro em glTF/GLB"
+type: dataset
+authors:
+  - given-names: Kayque
+    family-names: Rotondo
+    alias: kayquer
+repository-code: "https://github.com/kayquer/scitizia-agro-64"
+url: "https://github.com/kayquer/scitizia-agro-64"
+license: CC0-1.0
+abstract: "Coleção de 46 modelos do agro brasileiro em baixo polígono com visual retrô de console de 64 bits (cana, grãos, pecuária, sítio, café, mudas, máquinas, aviação agrícola e beira de estrada rural), em glTF 2.0 binário (.glb), com cor por vértice, texturas PNG de 64 px, prévias e catálogo JSON."
+keywords:
+  - low poly
+  - farm
+  - agriculture
+  - brazil
+  - sugarcane
+  - tractor
+  - harvester
+  - cattle
+  - rural
+  - 3d models
+  - gltf
+  - glb
+  - game assets
+  - retro
+  - 64-bit
