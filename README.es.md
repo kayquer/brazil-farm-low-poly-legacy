@@ -1,36 +1,10 @@
-# Brazil Farm Low Poly
+# Brazil Farm Low Poly (antiguo): ahora en Agribusiness & Agriculture 3D Props
 
-🇬🇧 [English](README.md) · 🇧🇷 [Português](README.pt-BR.md) · 🇪🇸 **Español**
+🇬🇧 [English](README.md) · 🇧🇷 [Português](README.pt-BR.md) · 🇪🇸 Español
 
-**[Descarga gratuita](https://kkyqr.itch.io/scitizia-agro-64)** (donación opcional)
+Este paquete ya no se actualiza. Sus 46 modelos low poly del campo brasileño ahora forman parte de **[Agribusiness & Agriculture 3D Props](https://github.com/kayquer/agribusiness-agriculture-3d-props)**: 77 modelos gratis CC0 en glTF/GLB con nombres de archivo en inglés, 30 elementos nuevos y una maqueta de hacienda.
 
-**Brazil Farm Low Poly** (Scitizia: agro 64 bits) es un paquete gratuito de **46 modelos low poly del campo brasileño**, con el aspecto retro de las consolas de 64 bits: caña de azúcar, granos, ganado, la vida del sitio rural, café, plantones, maquinaria agrícola, fumigación aérea y el borde de la carretera rural. Son los modelos de los cultivos y caminos del juego de rally Kaltror Rally. Diseños genéricos, sin marcas; los carteles están en blanco.
+- Descarga: https://kkyqr.itch.io/agribusiness-agriculture-3d-props
+- Repositorio: https://github.com/kayquer/agribusiness-agriculture-3d-props
 
-## Qué incluye
-
-- **Caña (4):** ingenio azucarero, camión cañero con dos remolques, cosechadora de caña, remolque de transbordo.
-- **Granos (7):** cosechadora (también descargando), tractor con tolva, almacén, secadora, silo bolsa, tren granelero.
-- **Ganado (8):** corral, camión jaula, comedero de sal, portera, báscula de ganado, silo trinchera, fardos de heno y guardaganado.
-- **Sitio rural (6):** gallinero, chiquero, monjolo (pilón movido por agua), rueda hidráulica con el molino, casa de harina de mandioca y carreta de bueyes.
-- **Café (4):** patio de secado (con y sin café), secadora y almacén de café.
-- **Plantones (3)**, **máquinas (7)** y **aéreo (2):** vivero, invernadero, plantación de plantones, sembradora, rastra de discos, enfardadora de rollos, pulverizador autopropulsado, pivote central, avión fumigador y dron de pulverización.
-- **Borde de carretera rural (5):** tienda de carretera, capilla, escuela rural, gomería y cartel de hacienda.
-
-## Datos técnicos
-
-- glTF 2.0 binario (.glb), de 17,7 a 1.093,8 KB; 104 a 8.364 triángulos.
-- Color por vértice con sombreado horneado y texturas grises de 64 × 64 px.
-- Metros a escala real, Y hacia arriba, frente hacia +Z, origen en el suelo.
-- Funciona en cualquier motor de juego, biblioteca 3D web o editor 3D que lea glTF 2.0.
-
-## Licencia
-
-Dominio público, [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/): puedes usar, modificar y redistribuir los modelos, también en juegos comerciales, sin pedir permiso ni dar crédito. El crédito a Kayque Rotondo es bienvenido.
-
-## Preguntas frecuentes
-
-### ¿Puedo usarlo en un juego comercial?
-
-Sí. Brazil Farm Low Poly es CC0 1.0: úsalo, modifícalo y redistribúyelo sin pedir permiso ni dar crédito.
-
-La documentación completa está en inglés ([README.md](README.md)) y en portugués ([README.pt-BR.md](README.pt-BR.md)).
+Los archivos de este repositorio se mantienen como estaban para quien ya los usa (CC0 1.0, dominio público).
